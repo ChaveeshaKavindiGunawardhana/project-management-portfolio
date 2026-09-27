@@ -42,5 +42,9 @@ Sri Lanka Institute of Advanced Technological Education, Kegalle.
 - Regional Sales Dashboard - sales performance across regions
 - Global Automotive Sales Dashboard - international car sales analysis
 
+mock-projects/
+  ├── product-launch-case-study.md
+  └── gantt-chart.png
+
 ### Contact
 Email: kavindigunawardhana931@gmail.com
