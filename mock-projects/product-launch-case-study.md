@@ -140,7 +140,6 @@ gantt
     Post-launch review & sign-off            :a13, 2026-04-14, 2026-04-24
 ```
 
-*(The chart above renders automatically as a visual timeline once uploaded to GitHub. The table below gives the same schedule in text form.)*
 
 | Phase | Task | Start | End | Duration |
 |---|---|---|---|---|
